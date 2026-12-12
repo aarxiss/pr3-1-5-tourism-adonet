@@ -1,0 +1,4 @@
+**/bin/
+**/obj/
+report_assets/
+video/*.mp4
